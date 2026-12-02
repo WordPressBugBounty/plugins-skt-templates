@@ -6803,3 +6803,27 @@ height:380px!important;}
 .skt-alumni-gathering-sec3-right-inner-box1-counter .elementor-counter-number-prefix{right:225px !important;}
 }
 /* SKT Alumni */
+
+/* SKT Water Generation */
+.water-generation-waterdrop{clip-path: path('M 75 0 C 75 0, 150 100, 150 140 A 75 75 0 0 1 0 140 C 0 100, 75 0, 75 0 Z');}
+.water-generation-mineral-water-box .water-generation-mineral-water-content{ visibility:hidden}
+.water-generation-mineral-water-box:hover .water-generation-mineral-water-content{ visibility:visible}
+.water-generation-mineral-water-box .elementor-widget-heading{ visibility:visible;}
+.water-generation-mineral-water-content {margin-left:auto !important; margin-right:auto !important;}
+.water-generation-purification-box .elementor-widget-image img {position:relative; z-index:99;}
+.water-generation-purification-box .elementor-widget-image::after {content:'';  width:270px; height:270px; background:#fff; position:absolute; left:50%; transform:translateX(-50%); border-radius:100%; top:-60px;}
+.water-generation-purification-box2 .elementor-widget-image::after {top:auto; bottom:-60px;}
+.water-generation-purification-box::after {content:''; width:200px; height: 2px; background: #fff; position: absolute; right: -110px; top: 230px; transform: rotate(50deg);}
+.water-generation-purification-box2::after {content:''; width:200px; height:2px; background:#fff; position:absolute; right:-100px; bottom:280px; transform:rotate(-50deg); top:auto;}
+.water-generation-purification-box2:nth-last-child(1)::after {display:none;}
+.water-generation-daily-need-bottle-text {transform:translateY(-50%);}
+.water-generation-refining-box::after {content:''; width:0; height:0; border-left:58px solid transparent; border-right:58px solid transparent; border-bottom:70px solid white; position:absolute !important; left:0 !important; right:0px !important; margin:0 auto; top:-35px; z-index:0;}
+.water-generation-engery-image-box::after {content:''; width:0; height:0; border-left:58px solid transparent; border-right:58px solid transparent; border-bottom:70px solid #7abff5; position:absolute !important; left:0 !important; right:0px !important; margin:0 auto; top:-43px; z-index:0;}
+.water-generation-daily-need-bottle-text::after {content:''; width: 0; height: 0; border-left: 75px solid transparent; border-right: 75px solid transparent; border-bottom:105px solid #6cbdfd; position:absolute !important; left:0 !important; right:0px !important; margin:0 auto; top:-60px; z-index: 0;}
+.water-generation-aqua-fresh-image-text {position:absolute !important; right:155px; top:60px; z-index:99 !important;}
+.water-generation-home-banner{--min-height: 0px; min-height: 0 !important; height: auto !important; aspect-ratio: 1920 / 950; background-size: 100% 100% !important; background-position: center center !important; background-repeat: no-repeat !important;}
+.water-generation-home-banner > .e-con-inner, .water-generation-home-banner > .elementor-container{height: 100%; min-height: 0; align-items: center; justify-content: center;}
+@media (max-width: 767px){
+.water-generation-home-banner {aspect-ratio: auto; min-height: 60vw !important; background-size: cover !important;}
+}
+/* SKT Water Generation */

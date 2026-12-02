@@ -397,6 +397,15 @@ if ( ! class_exists( '\SktThemes\PageTemplatesDirectory' ) ) {
 				'required_plugins' => array( 'elementor' => array( 'title' => __( 'Elementor Page Builder', 'skt-templates' ) ) ),
 			);
 			$templates_list = array(
+				'skt-water-generation'	=> array(
+					'title'       => __( 'SKT Water Generation', 'skt-templates' ),
+					'description' => __( 'It downloads from our website sktthemes.org, once you do it you will get the exact preview like shown in the demo. Steps after downloading the theme: Upload it via appearance>themes>add new>upload theme zip file and activate the theme.', 'skt-templates' ),
+					'theme_url'   => esc_url('#'),
+					'demo_url'    => esc_url('https://demosktthemes.com/free/skt-water-generation/'),
+					'screenshot'  => esc_url('https://demosktthemes.com/free/skt-water-generation/skt-water-generation.jpg'),
+					'import_file' => esc_url('https://demosktthemes.com/free/skt-water-generation/skt-water-generation.json'),
+					'keywords'    => __( ' water generation, water, aqua, purity, filteration, natural, natural water' ),
+				),
 				'skt-alumni'	=> array(
 					'title'       => __( 'SKT Alumni', 'skt-templates' ),
 					'description' => __( 'It downloads from our website sktthemes.org, once you do it you will get the exact preview like shown in the demo. Steps after downloading the theme: Upload it via appearance>themes>add new>upload theme zip file and activate the theme.', 'skt-templates' ),
